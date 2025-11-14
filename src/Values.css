@@ -1,0 +1,59 @@
+.innerFlex {
+    display: flex;
+}
+
+.innerFlex>img {
+    margin-right: 50px;
+    width: 150px;
+}
+
+.griddy {
+    margin: 50px;
+    margin-top: 100px;
+    margin-left: 150px;
+}
+
+.four {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+.solidcont2 {
+    display: flex;
+    position: absolute;
+    left: 1px;
+    animation: 5s moveeee2 infinite ease-out;
+}
+
+.doublecont2 {
+    display: flex;
+    align-items: center;
+    margin-right: 50px;
+}
+
+.stick2 {
+    width: 1500px;
+    height: 5px;
+    background: linear-gradient(to right, #110f0f, orangered);
+    box-shadow: 5px 5px 15px orangered, -5px -5px 15px orangered;
+}
+
+.circle2 {
+    width: 10px;
+    height: 10px;
+    background-color: orangered;
+    border-radius: 50%;
+    box-shadow: 5px 5px 15px orangered, -5px -5px 15px orangered;
+
+}
+
+@keyframes moveeee2 {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-50%);
+    }
+}

@@ -1,0 +1,52 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #110f0f;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+    padding: 20px;
+}
+
+.nav5 {
+    display: flex;
+}
+
+.nav5>h2 {
+    cursor: pointer;
+    margin-right: 15px;
+}
+
+button {
+    background-color: rgba(255, 68, 0, 0.441);
+    border: solid 2px orangered;
+    color: white;
+    padding: 10px;
+    width: 120px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: transparent;
+    transition: 0.3s;
+    box-shadow: 3px 3px 13px orangered, -3px -3px 13px orangered;
+    transform: scale(0.8);
+}
+
+a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: white;
+    font-size: 30px;
+}
+img{
+    width: 100px;
+}

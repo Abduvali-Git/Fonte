@@ -1,0 +1,46 @@
+.blackp {
+    display: flex;
+    justify-content: space-around;
+    background-color: black;
+    height: 70vh;
+}
+
+.blackp img {
+    width: 20%;
+    filter: brightness(300%);
+}
+
+.blackp input {
+    background-color: #110f0f;
+    border: none;
+    padding: 15px;
+    color: white;
+}
+
+.blackp input:focus {
+    outline: 2px solid orangered;
+    box-shadow: 3px 3px 5px orangered, -3px -3px 5px orangered;
+}
+
+.inputCont {
+    margin-top: 100px;
+}
+
+.inp1 {
+    width: 550px;
+}
+
+.inp2 {
+    margin-right: 10px;
+    width: 270px;
+    margin-top: 10px;
+}
+
+.inp3 {
+    width: 550px;
+    margin-top: 10px;
+    height: 20vh;
+}
+.btn1{
+    margin-left: 200px;
+}

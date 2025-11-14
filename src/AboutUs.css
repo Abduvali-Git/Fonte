@@ -1,0 +1,74 @@
+body {
+    overflow-x: hidden;
+}
+
+.mainAbout {
+    display: flex;
+    justify-content: space-around;
+}
+
+.sp {
+    margin: 20px;
+}
+
+h1 {
+    color: white;
+}
+
+i {
+    font-family: cursive;
+    color: gray;
+}
+
+.Aboutimg {
+    width: 20%;
+    filter: grayscale(100%);
+    height: 50vh;
+}
+
+.doc {
+    width: 15%;
+    margin-right: 5px;
+}
+
+.solidcont {
+    display: flex;
+    position: absolute;
+    left: -1500px;
+    animation: 5s moveeee infinite ease-out ;
+}
+
+.doublecont {
+    display: flex;
+    align-items: center;
+    margin-right: 50px;
+}
+
+.stick {
+    width: 1500px;
+    height: 5px;
+    background: linear-gradient(to right, #110f0f, orangered);
+    box-shadow: 5px 5px 15px orangered, -5px -5px 15px orangered;
+}
+
+.circle {
+    width: 10px;
+    height: 10px;
+    background-color: orangered;
+    border-radius: 50%;
+    box-shadow: 5px 5px 15px orangered, -5px -5px 15px orangered;
+
+}
+.btn{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+@keyframes moveeee {
+    from{
+        transform: translateX(0);
+    }
+    to{
+        transform: translateX(45%);
+    }
+}
